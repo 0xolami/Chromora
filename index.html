@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chromora</title>
+    <link rel="icon" type="image/png" href="./image.png" sizez="40x40" style="border-radius: 50px;">
+    <link rel=" preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./chromora.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark" id="brandMark"></div>
+                <div>
+                    <div class="brand-name">Chromora</div>
+                    <div class="brand-tag">Color palette generator</div>
+                </div>
+            </div>
+            <div class="mode-pills" id="modePills">
+                <button class="pill active" data-mode="random">Random</button>
+                <button class="pill" data-mode="pastel">Pastel</button>
+                <button class="pill" data-mode="monochromatic">Mono</button>
+                <button class="pill" data-mode="analogous">Analogous</button>
+                <button class="pill" data-mode="complementary">Complementary</button>
+                <button class="pill" data-mode="triadic">Triadic</button>
+            </div>
+        </header>
+
+        <div class="hue-strip">
+            <div class="hue-gradient"></div>
+            <div class="hue-markers" id="hueMarkers"></div>
+        </div>
+
+        <main class="palette-row" id="paletteRow"></main>
+
+        <footer class="toolbar">
+            <div class="export-group">
+                <button class="export-btn" data-export="hex">Copy hex codes</button>
+                <button class="export-btn" data-export="css">Copy as CSS</button>
+                <button class="export-btn" data-export="json">Copy as JSON</button>
+            </div>
+            <button class="generate-btn" id="generateBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 3h5v5" />
+                    <path d="M4 20L21 3" />
+                    <path d="M21 16v5h-5" />
+                    <path d="M15 15l6 6" />
+                    <path d="M4 4l5 5" />
+                </svg>
+                Generate palette
+                <kbd>Space</kbd>
+            </button>
+        </footer>
+
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="./chromora.js">
+
+    </script>
+</body>
+
+</html>
